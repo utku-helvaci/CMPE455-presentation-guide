@@ -1,0 +1,7 @@
+SUMMER TRAINING REPORT (test document)
+Student: Ayşe Örnek, 22001234
+Company: Example Software Ltd., Famagusta
+Period: 1 July - 9 August 2026
+
+I worked in the web team. My task was a small tool that checks forms before
+they are sent. I used Python and JavaScript, and I tested it with my mentor.
