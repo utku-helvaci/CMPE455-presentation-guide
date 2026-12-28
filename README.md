@@ -13,6 +13,6 @@ How to run the live demo of STMA, the CMPE455/CMSE456 term project: where to cli
 
 The submitted project is in [its own repository](https://github.com/utku-helvaci/CMPE455). Nothing there was changed for this guide.
 
-All people, accounts, keys and reports in the pictures are invented. The pictures were taken in a test network of virtual machines.
+All people, accounts, keys and reports in the pictures are invented. The pictures were taken on one computer, with a separate container for each laptop.
 
 The Atkinson Hyperlegible fonts are under the [SIL Open Font License](assets/fonts/OFL.txt).
