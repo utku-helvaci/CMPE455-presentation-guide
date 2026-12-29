@@ -8,10 +8,10 @@ How to run the live demo of STMA, the CMPE455/CMSE456 term project: where to cli
 | Folder | What is in it |
 | --- | --- |
 | `index.html`, `tr.html` | The guide in both languages. Plain HTML, no build step. |
-| `demo-kit/` | `stma-demo.sh`, the helper for the server terminal, and two short test reports. |
+| `demo-kit/` | `stma-demo.sh`, the helper for the server terminal (`stma-demo.bat` and `stma-demo.ps1` on Windows), and two short test reports. |
 | `assets/logpoints.js` | The texts to paste into Chrome's debugger, so that the console shows the keys, hashes and signatures. |
 
-The submitted project is in [its own repository](https://github.com/utku-helvaci/CMPE455). Nothing there was changed for this guide.
+The project is in [its own repository](https://github.com/utku-helvaci/CMPE455).
 
 All people, accounts, keys and reports in the pictures are invented. The pictures were taken on one computer, with a separate container for each laptop.
 

@@ -1,0 +1,5 @@
+# The page offers these files for download exactly as they are stored here,
+# so the Windows ones keep their Windows line endings.
+*.bat -text
+*.ps1 -text
+*.sh text eol=lf
